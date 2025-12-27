@@ -1,0 +1,1155 @@
+{
+  "应用清单": [
+    {
+      "包名": "com.seewo.studystation.launcher",
+      "应用名称": "学习机桌面",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.dock",
+      "应用名称": "底部导航栏(Dock)",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.systemconfig",
+      "应用名称": "系统配置",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.systemmanager",
+      "应用名称": "系统管家",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.settings",
+      "应用名称": "设置",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.update",
+      "应用名称": "系统更新",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.setupwizard",
+      "应用名称": "开机向导",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.service",
+      "应用名称": "学习机系统服务",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.studyStationServer",
+      "应用名称": "学习机核心服务",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.service.helper",
+      "应用名称": "希沃管家",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.ota",
+      "应用名称": "OTA升级",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.browser",
+      "应用名称": "浏览器",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.file",
+      "应用名称": "文件管理",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.gallery",
+      "应用名称": "相册",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.calendar",
+      "应用名称": "日历",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.factorytest",
+      "应用名称": "工厂测试",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.exception.reporter",
+      "应用名称": "异常上报服务",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.eclass.startupsettings",
+      "应用名称": "启动项设置",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.eclass.settings",
+      "应用名称": "Eclass设置",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.guide",
+      "应用名称": "新手引导",
+      "建议分类": "系统组件",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.friday",
+      "应用名称": "语音助手(Friday)",
+      "建议分类": "AI与感知",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.secureguard",
+      "应用名称": "广告拦截助手",
+      "建议分类": "AI与感知",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.eyecare.assistant",
+      "应用名称": "护眼助手",
+      "建议分类": "AI与感知",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.sitting",
+      "应用名称": "坐姿检测",
+      "建议分类": "AI与感知",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.aiagent",
+      "应用名称": "AI学伴",
+      "建议分类": "AI与感知",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.aientalk",
+      "应用名称": "AI口语对练",
+      "建议分类": "AI与感知",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.eclass.enarticleanalysis",
+      "应用名称": "AI作文批改",
+      "建议分类": "AI与感知",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.cabin",
+      "应用名称": "空间站",
+      "建议分类": "学习工具",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.studyplan",
+      "应用名称": "学习计划",
+      "建议分类": "学习工具",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.companion",
+      "应用名称": "伴学",
+      "建议分类": "学习工具",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.syncstudy",
+      "应用名称": "随堂学",
+      "建议分类": "学习工具",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.book",
+      "应用名称": "指尖查词",
+      "建议分类": "学习工具",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.wrongbook",
+      "应用名称": "错题本",
+      "建议分类": "学习工具",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.questionsearch",
+      "应用名称": "题目答疑",
+      "建议分类": "学习工具",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.interactive.frame",
+      "应用名称": "互动课播放器",
+      "建议分类": "学习工具",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.microcourse",
+      "应用名称": "知识课程",
+      "建议分类": "综合课程",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.aitraining",
+      "应用名称": "幼小衔接训练营",
+      "建议分类": "综合课程",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.bookgallery",
+      "应用名称": "绘本馆",
+      "建议分类": "语文/阅读",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.picturebook",
+      "应用名称": "绘本伴读",
+      "建议分类": "语文/阅读",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.read",
+      "应用名称": "读书",
+      "建议分类": "语文/阅读",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.story",
+      "应用名称": "熏听屋",
+      "建议分类": "语文/阅读",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.chinese",
+      "应用名称": "识字词",
+      "建议分类": "语文/阅读",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.cnpicbook",
+      "应用名称": "中文绘本精读",
+      "建议分类": "语文/阅读",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.article",
+      "应用名称": "语文作文",
+      "建议分类": "语文/阅读",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.cncorrect",
+      "应用名称": "字词检查",
+      "建议分类": "语文/阅读",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.eclass.feihualing",
+      "应用名称": "古诗词(飞花令)",
+      "建议分类": "语文/阅读",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.pinyin",
+      "应用名称": "学拼音",
+      "建议分类": "语文/阅读",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.math",
+      "应用名称": "数学思维",
+      "建议分类": "数学/逻辑",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.mathbeginner",
+      "应用名称": "数学启蒙",
+      "建议分类": "数学/逻辑",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.arithmetic",
+      "应用名称": "口算挑战",
+      "建议分类": "数学/逻辑",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.correct",
+      "应用名称": "口算检查",
+      "建议分类": "数学/逻辑",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.coding",
+      "应用名称": "编程思维",
+      "建议分类": "数学/逻辑",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.exam",
+      "应用名称": "优学练习",
+      "建议分类": "数学/逻辑",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.english",
+      "应用名称": "单词认读",
+      "建议分类": "英语",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.enlightenment",
+      "应用名称": "英文绘本精读",
+      "建议分类": "英语",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.studystation.spelling",
+      "应用名称": "自然拼读",
+      "建议分类": "英语",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.jxw.tbdd",
+      "应用名称": "九学王同步点读",
+      "建议分类": "第三方/资源",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.jxw.wy",
+      "应用名称": "九学王外研版",
+      "建议分类": "第三方/资源",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.lcm.overlay.hengjiurui",
+      "应用名称": "LCM资源(恒久瑞)",
+      "建议分类": "第三方/资源",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.lcm.overlay.ouling",
+      "应用名称": "LCM资源(欧玲)",
+      "建议分类": "第三方/资源",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.lcm.overlay.ouling2",
+      "应用名称": "LCM资源(欧玲2)",
+      "建议分类": "第三方/资源",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "包名": "com.seewo.easipallet",
+      "应用名称": "创意画板",
+      "建议分类": "兴趣/其他",
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "父记录": [
+        {
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text_arr": [],
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "机型清单": [
+    {
+      "model": "TC01",
+      "分辨率": "1920x1080",
+      "屏幕比例": "16:9",
+      "机型": "W0",
+      "项目型号": "TC01"
+    },
+    {
+      "model": "TC02",
+      "分辨率": "1920x1080",
+      "屏幕比例": "16:9",
+      "机型": "W1",
+      "项目型号": "TC02"
+    },
+    {
+      "model": "DT15PA",
+      "分辨率": "1920x1080",
+      "屏幕比例": "16:9",
+      "机型": "W2",
+      "项目型号": "DT15PA"
+    },
+    {
+      "model": "XTW31",
+      "分辨率": "2560x1600",
+      "屏幕比例": "16:10",
+      "机型": "W3",
+      "项目型号": "XTW31"
+    },
+    {
+      "model": "XPV11",
+      "分辨率": "2160x1440",
+      "屏幕比例": "3:2",
+      "机型": "V1",
+      "项目型号": "XPV11"
+    },
+    {
+      "model": "XPT11",
+      "分辨率": "2000x1200",
+      "屏幕比例": "5:3",
+      "机型": "T1",
+      "项目型号": "XPT11"
+    },
+    {
+      "model": "XPT21",
+      "分辨率": "1920x1200",
+      "屏幕比例": "16:10",
+      "机型": "T2",
+      "项目型号": "XPT21"
+    },
+    {
+      "model": "XPT31",
+      "分辨率": "1920x1200",
+      "屏幕比例": "16:10",
+      "机型": "T3（T20）",
+      "项目型号": "XPT31"
+    },
+    {
+      "model": "XTA11",
+      "分辨率": "1920x1080",
+      "屏幕比例": "16:9",
+      "机型": "W20（Ace1）",
+      "项目型号": "XTA11"
+    },
+    {
+      "model": "XPV21",
+      "分辨率": "1920x1200",
+      "屏幕比例": "16:10",
+      "机型": "V2",
+      "项目型号": "XPV21"
+    },
+    {
+      "model": "XPG13",
+      "分辨率": "1920x1200",
+      "屏幕比例": "16:10",
+      "机型": "XPG13",
+      "项目型号": "XPG13"
+    },
+    {
+      "model": "XPK11",
+      "分辨率": "2400x1600",
+      "屏幕比例": "3:2",
+      "机型": "K10",
+      "项目型号": "XPK11"
+    },
+    {
+      "model": "XPT21",
+      "分辨率": "1920x1200",
+      "屏幕比例": "16:10",
+      "机型": "T2 A733",
+      "项目型号": "XPT23\n"
+    },
+    {
+      "model": "XPT31",
+      "分辨率": "1920x1200",
+      "屏幕比例": "16:10",
+      "机型": "T3（T20）",
+      "项目型号": "待定"
+    },
+    {
+      "model": "XPK31",
+      "分辨率": "2400x1600",
+      "屏幕比例": "3:2",
+      "机型": "K30",
+      "项目型号": "XPK31"
+    }
+  ],
+  "应用差异规则": [
+    {
+      "关联应用": [
+        {
+          "record_ids": [
+            "recv5OFdXvwDPG",
+            "recx5bDnqK"
+          ],
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text": "AI学伴,学习机桌面",
+          "text_arr": [
+            "AI学伴",
+            "学习机桌面"
+          ],
+          "type": "text"
+        }
+      ],
+      "差异类型": "应用功能差异",
+      "规则简述": "桌面AI老师",
+      "适用机型": [
+        {
+          "record_ids": [
+            "recv5OHjbup6Co",
+            "recv5OHjbuDpxT",
+            "recv5OHjbu5o9K",
+            "recv5OHjbuootg",
+            "recv5OHjbuBTna",
+            "recv5OHjbu7RE3",
+            "recv5OHGg1brKm"
+          ],
+          "table_id": "tblHuaVdVybDgryD",
+          "text": "W1,W2,W3,V2,W20（Ace1）,K10,K30",
+          "text_arr": [
+            "W1",
+            "W2",
+            "W3",
+            "V2",
+            "W20（Ace1）",
+            "K10",
+            "K30"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "关联应用": [
+        {
+          "record_ids": [
+            "recrrWDl5S"
+          ],
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text": "设置",
+          "text_arr": [
+            "设置"
+          ],
+          "type": "text"
+        }
+      ],
+      "差异类型": "分支差异",
+      "差异详情": "stable-lower：android 10 / 11机型；stable-a14：android 14 / 15机型",
+      "规则简述": "设置发布需要区分不同分支",
+      "适用机型": [
+        {
+          "record_ids": [
+            "recv5OHb1QWE1a",
+            "recv5OHjbup6Co",
+            "recv5OHjbuDpxT",
+            "recv5OHjbu5o9K",
+            "recv5OHjbufFHP",
+            "recv5OHjbu68qw",
+            "recv5OHjbupxaD",
+            "recv5OHjbuYqhP",
+            "recv5OHjbuBTna",
+            "recv5OHjbuootg",
+            "recv5OHjbuBUQA",
+            "recv5OHjbu7RE3",
+            "recv5OHjbuRe9m",
+            "recv5OHjbuy3ij",
+            "recv5OHGg1brKm"
+          ],
+          "table_id": "tblHuaVdVybDgryD",
+          "text": "W0,W1,W2,W3,V1,T1,T2,T3（T20）,W20（Ace1）,V2,XPG13,K10,T2 A733,T3（T20）,K30",
+          "text_arr": [
+            "W0",
+            "W1",
+            "W2",
+            "W3",
+            "V1",
+            "T1",
+            "T2",
+            "T3（T20）",
+            "W20（Ace1）",
+            "V2",
+            "XPG13",
+            "K10",
+            "T2 A733",
+            "T3（T20）",
+            "K30"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "关联应用": [
+        {
+          "record_ids": [
+            "recv5OFdXvs9Fv"
+          ],
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text": "坐姿检测",
+          "text_arr": [
+            "坐姿检测"
+          ],
+          "type": "text"
+        }
+      ],
+      "差异类型": "分支差异",
+      "差异详情": "release:w2、w3；stable：其他机型",
+      "规则简述": "坐姿检测发布需要区分不同分支",
+      "适用机型": [
+        {
+          "record_ids": [
+            "recv5OHb1QWE1a",
+            "recv5OHjbup6Co",
+            "recv5OHjbuDpxT",
+            "recv5OHjbu5o9K",
+            "recv5OHjbufFHP",
+            "recv5OHjbu68qw",
+            "recv5OHjbupxaD",
+            "recv5OHjbuYqhP",
+            "recv5OHjbuBTna",
+            "recv5OHjbuootg",
+            "recv5OHjbuBUQA",
+            "recv5OHjbu7RE3",
+            "recv5OHjbuRe9m",
+            "recv5OHjbuy3ij",
+            "recv5OHGg1brKm"
+          ],
+          "table_id": "tblHuaVdVybDgryD",
+          "text": "W0,W1,W2,W3,V1,T1,T2,T3（T20）,W20（Ace1）,V2,XPG13,K10,T2 A733,T3（T20）,K30",
+          "text_arr": [
+            "W0",
+            "W1",
+            "W2",
+            "W3",
+            "V1",
+            "T1",
+            "T2",
+            "T3（T20）",
+            "W20（Ace1）",
+            "V2",
+            "XPG13",
+            "K10",
+            "T2 A733",
+            "T3（T20）",
+            "K30"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "关联应用": [
+        {
+          "record_ids": [
+            "recv5OFdXvH67J"
+          ],
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text": "护眼助手",
+          "text_arr": [
+            "护眼助手"
+          ],
+          "type": "text"
+        }
+      ],
+      "差异类型": "分支差异",
+      "差异详情": "有flavor区分机型；vision：有视力检测，W3/W20；general：无视力检测，其他机型",
+      "规则简述": "护眼助手发布需要区分不同分支",
+      "适用机型": [
+        {
+          "record_ids": [
+            "recv5OHb1QWE1a",
+            "recv5OHjbup6Co",
+            "recv5OHjbuDpxT",
+            "recv5OHjbu5o9K",
+            "recv5OHjbufFHP",
+            "recv5OHjbu68qw",
+            "recv5OHjbupxaD",
+            "recv5OHjbuYqhP",
+            "recv5OHjbuBTna",
+            "recv5OHjbuootg",
+            "recv5OHjbuBUQA",
+            "recv5OHjbu7RE3",
+            "recv5OHjbuRe9m",
+            "recv5OHjbuy3ij",
+            "recv5OHGg1brKm"
+          ],
+          "table_id": "tblHuaVdVybDgryD",
+          "text": "W0,W1,W2,W3,V1,T1,T2,T3（T20）,W20（Ace1）,V2,XPG13,K10,T2 A733,T3（T20）,K30",
+          "text_arr": [
+            "W0",
+            "W1",
+            "W2",
+            "W3",
+            "V1",
+            "T1",
+            "T2",
+            "T3（T20）",
+            "W20（Ace1）",
+            "V2",
+            "XPG13",
+            "K10",
+            "T2 A733",
+            "T3（T20）",
+            "K30"
+          ],
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "关联应用": [
+        {
+          "record_ids": [
+            "recrDFVPFl"
+          ],
+          "table_id": "tbldt1rkqUJ8flVh",
+          "text": "开机向导",
+          "text_arr": [
+            "开机向导"
+          ],
+          "type": "text"
+        }
+      ],
+      "差异类型": "分支差异",
+      "差异详情": "同设置，stable-lower：android 10 / 11机型；stable-a14：android 14 / 15机型",
+      "规则简述": "开机网络引导设置",
+      "适用机型": [
+        {
+          "record_ids": [
+            "recv5OHb1QWE1a",
+            "recv5OHjbup6Co",
+            "recv5OHjbuDpxT",
+            "recv5OHjbu5o9K",
+            "recv5OHjbufFHP",
+            "recv5OHjbu68qw",
+            "recv5OHjbupxaD",
+            "recv5OHjbuYqhP",
+            "recv5OHjbuBTna",
+            "recv5OHjbuootg",
+            "recv5OHjbuBUQA",
+            "recv5OHjbu7RE3",
+            "recv5OHjbuRe9m",
+            "recv5OHjbuy3ij",
+            "recv5OHGg1brKm"
+          ],
+          "table_id": "tblHuaVdVybDgryD",
+          "text": "W0,W1,W2,W3,V1,T1,T2,T3（T20）,W20（Ace1）,V2,XPG13,K10,T2 A733,T3（T20）,K30",
+          "text_arr": [
+            "W0",
+            "W1",
+            "W2",
+            "W3",
+            "V1",
+            "T1",
+            "T2",
+            "T3（T20）",
+            "W20（Ace1）",
+            "V2",
+            "XPG13",
+            "K10",
+            "T2 A733",
+            "T3（T20）",
+            "K30"
+          ],
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

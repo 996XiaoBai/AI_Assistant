@@ -1,0 +1,35 @@
+# tasks.yaml
+
+# ================= 全局设置 =================
+settings:
+  # 默认文件保存路径
+  # 如果命令行没有加 --out 参数，就存到这里
+  output_dir: "./data_output"
+
+# ================= 任务列表 =================
+# 如果命令行运行 python main.py --format json，这里会被覆盖
+tasks:
+
+  - name: "学习机应用适配"
+    type: "bitable"
+    token: "XmIjb3qZXa1dl5sqSVYcRGSMnCe"
+    format: "json"
+    output_file: "learning_machine_data.json"
+    # [可选] 只下载指定的子表 (填表名)
+    # target_tables: ["任务列表", "成员管理"]
+
+  - name: "新自研应用Checklist"
+    type: "sheet"
+    token: "IpzKs3cKThsmZ0tMCYccXXg9n7g"
+    format: "json"
+    output_file: "new_app_checklist.json"
+    target_sheets:
+      - "注意事项"
+
+  - name: "新机型适配需求checklist"
+    type: "sheet"
+    token: "MJv7scjdAh1V43toYRLcae09nhd"
+    format: "json"
+    output_file: "model_adaptation.json"
+    # 如果不写 target_sheets，默认下载所有页
+

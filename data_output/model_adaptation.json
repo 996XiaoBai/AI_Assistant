@@ -1,0 +1,262 @@
+{
+  "新机型适配checklist": [
+    [
+      "需求范围与分类",
+      "任务",
+      "具体检查点",
+      "跟进人",
+      "相关资料链接",
+      "进度",
+      "备注"
+    ],
+    [
+      "项目基础信息",
+      "对标现有哪款产品",
+      "V20",
+      "产品",
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      "定义软件型号",
+      "XPK31_asp_gscore",
+      "产品",
+      [
+        {
+          "cellPosition": null,
+          "link": "https://doc.weixin.qq.com/sheet/e3_ANUAoQbDAPk0HbIXZB6TXq3brpCE3?scode=AKEAkwcCAA4aAoQvqyATgAKAbHAOk&tab=l9tauk",
+          "text": "https://doc.weixin.qq.com/sheet/e3_ANUAoQbDAPk0HbIXZB6TXq3brpCE3?scode=AKEAkwcCAA4aAoQvqyATgAKAbHAOk&tab=l9tauk",
+          "type": "url"
+        }
+      ],
+      null,
+      null
+    ],
+    [
+      null,
+      "软件型号配置：应用管理&流水线配置",
+      "1、检查应用管理中策略是否已配置 ",
+      "前端",
+      [
+        {
+          "cellPosition": null,
+          "link": "http://portal.conf.cvte.com/#/appid=study-minder-server",
+          "text": "http://portal.conf.cvte.com/#/appid=study-minder-server",
+          "type": "url"
+        },
+        {
+          "text": " strategy-model",
+          "type": "text"
+        },
+        {
+          "text": "\n",
+          "type": "text"
+        }
+      ],
+      "已完成",
+      null
+    ],
+    [
+      null,
+      null,
+      "2、检查发布流水线是否已配置",
+      "测试",
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "3、检查希沃专区活动是否配置",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "通用业务需求",
+      "资源确定",
+      "输出资源清单，特别付费资源",
+      "产品",
+      [
+        {
+          "cellPosition": null,
+          "link": "https://doc.weixin.qq.com/sheet/e3_ANUAoQbDAPk0HbIXZB6TXq3brpCE3?scode=AKEAkwcCAA4uKINLTIATgAKAbHAOk&tab=so9htb",
+          "text": "https://doc.weixin.qq.com/sheet/e3_ANUAoQbDAPk0HbIXZB6TXq3brpCE3?scode=AKEAkwcCAA4uKINLTIATgAKAbHAOk&tab=so9htb",
+          "type": "url"
+        }
+      ],
+      null,
+      null
+    ],
+    [
+      null,
+      "资源适配",
+      "1、approve配置",
+      "后台",
+      [
+        {
+          "link": "https://ocn7iwsyixhz.feishu.cn/wiki/VJPywaOJQiGOV2keQ0dcdnAbnBf",
+          "mentionNotify": false,
+          "mentionType": 22,
+          "text": "新增机型适配检查点",
+          "token": "VJPywaOJQiGOV2keQ0dcdnAbnBf",
+          "type": "mention"
+        },
+        {
+          "text": " ",
+          "type": "text"
+        }
+      ],
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "2、代码变更",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      "激活信息上报 「含外部供应商」",
+      null,
+      "后台&系统IOT",
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      "桌面文件夹配置",
+      null,
+      "后台",
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      "应用适配",
+      null,
+      "大前端",
+      null,
+      "测试中",
+      "系统预装应用"
+    ],
+    [
+      null,
+      "小程序适配/家长APP适配",
+      "1、appcode",
+      "后台",
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "2、设备型号显示",
+      "后台",
+      null,
+      "进行中",
+      null
+    ],
+    [
+      null,
+      null,
+      "3、管控列表显示相关",
+      "后台",
+      null,
+      "进行中",
+      null
+    ],
+    [
+      null,
+      null,
+      "4、小程序适配",
+      "小程序",
+      null,
+      "研发中",
+      null
+    ],
+    [
+      null,
+      "常见问题列表",
+      "配置对应机型的场景问题列表",
+      "产品",
+      null,
+      null,
+      null
+    ],
+    [
+      "定制需求",
+      "是否有现有产品对标",
+      "V20",
+      null,
+      "如有需求链接则贴上需求描述",
+      null,
+      null
+    ],
+    [
+      null,
+      "是否有增减付费渠道",
+      "咿啦绘本资源、同步点读、5.3教辅、试卷中心、高思",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      "是否有优化需求",
+      "暂无",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      "是否有新增需求",
+      "暂无",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "其他",
+      "希沃优享活动配置",
+      null,
+      "产品",
+      null,
+      "未配置",
+      null
+    ],
+    [
+      null,
+      "应用策略配置&更新",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      "合入系统固件",
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ]
+}
